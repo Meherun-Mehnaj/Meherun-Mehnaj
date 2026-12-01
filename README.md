@@ -45,7 +45,7 @@ fun_fact:     equally excited by dumb jokes and nerdy rabbit holes
 
 - 🏆 **1st Runner-up, HULT Prize National Bangladesh 2026** and **HULT Prize UIU 2026** with NeuroChain
 - 🚀 **National Finalist, Solvio AI Hackathon 2025**, out of 650+ teams
-- 🎓 **Academic Excellence Scholarship** for 8 trimesters in a row, including 6 full-tuition awards
+- 🎓 **Academic Excellence Scholarship** for 9 trimesters in a row, including 6 full-tuition awards
 - 🥉 **3rd Runner-up**, UIU CSE Project Show · **6th Runner-up**, DBMS Project Show
 - 💡 **Top Solver (Female)**, Code of Clash
 - 🤝 **Founding Joint Secretary**, UIU Data Science Club
